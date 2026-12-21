@@ -7,550 +7,547 @@ msgstr ""
 "Project-Id-Version: Kodi Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-19 11:27+0000\n"
+"Last-Translator: enterthedragon <julian@hotmail.de>\n"
+"Language-Team: German <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-tetradui/de_de/>\n"
 "Language: de_de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "TetradUI is a skin add-on for Kodi media center"
-msgstr ""
+msgstr "TetradUI ist ein Skin-Addon für das Kodi Media Center"
 
 msgctxt "Addon Description"
 msgid "TetradUI is a skin add-on for Kodi media center. The aim with TetradUI is to create a fresh modern homage of the classic blades-style UI found in the original Xbox360 dashboard. Also seen in the works of Team Blackbolt and Jezz_X with projects MC360 and JX720 respectively. TetradUI is based on JX720 by Jezz_X.[CR]This add-on was created by Jezz_X and TeamUI."
-msgstr ""
+msgstr "TetradUI ist ein Skin-Addon für das Kodi Media Center. Ziel von TetradUI ist es, eine frische, moderne Hommage an die klassische Blades-Oberfläche des ursprünglichen Xbox-360-Dashboards zu schaffen – wie sie auch in den Projekten MC360 von Team Blackbolt und JX720 von Jezz_X zu sehen war. TetradUI basiert auf JX720 von Jezz_X.[CR]Dieses Addon wurde von Jezz_X und TeamUI erstellt."
 
 msgctxt "#31001"
 msgid "media"
-msgstr ""
+msgstr "Medien"
 
 msgctxt "#31002"
 msgid "apps"
-msgstr ""
+msgstr "Apps"
 
 msgctxt "#31003"
 msgid "system"
-msgstr ""
+msgstr "System"
 
 msgctxt "#31004"
 msgid "weather"
-msgstr ""
+msgstr "Wetter"
 
 msgctxt "#31005"
 msgid "Apps"
-msgstr ""
+msgstr "Apps"
 
 # empty strings from id 31006 to 31009
 msgctxt "#31010"
 msgid "TetradUI is a passion project made by TeamUI.[CR]It's a big project and it takes a [I]lot[/I] of effort to develop and maintain.[CR]Consider scanning this QR and make a donation to help keep this project healthy.[CR]Any amount helps greatly and is much appreciated."
-msgstr ""
+msgstr "TetradUI ist ein Herzensprojekt von TeamUI.[CR]Es ist ein großes Projekt und die Entwicklung und Pflege erfordert [I]sehr viel[/I] Arbeit.[CR]Scanne gerne diesen QR-Code und spende, um das Projekt lebendig zu halten.[CR]Jeder Betrag hilft enorm und wird sehr geschätzt."
 
 msgctxt "#31011"
 msgid "Applications"
-msgstr ""
+msgstr "Anwendungen"
 
 msgctxt "#31022"
 msgid "Forecast"
-msgstr ""
+msgstr "Vorhersage"
 
 msgctxt "#31023"
 msgid "Updated:"
-msgstr ""
+msgstr "Aktualisiert:"
 
 msgctxt "#31024"
 msgid "Current Temperature"
-msgstr ""
+msgstr "Aktuelle Temperatur"
 
 msgctxt "#31026"
 msgid "Current"
-msgstr ""
+msgstr "Aktuell"
 
 msgctxt "#31102"
 msgid "Power Options"
-msgstr ""
+msgstr "Energieeinstellungen"
 
 # empty strings from id 31103 to 31199
 msgctxt "#31200"
 msgid "Items"
-msgstr ""
+msgstr "Einträge"
 
 msgctxt "#31201"
 msgid "Page"
-msgstr ""
+msgstr "Seite"
 
 msgctxt "#31202"
 msgid "VIEW OPTIONS"
-msgstr ""
+msgstr "ANSICHTSOPTIONEN"
 
 msgctxt "#31203"
 msgid "PLAYER OPTIONS"
-msgstr ""
+msgstr "PLAYER-OPTIONEN"
 
 # empty strings from id 31204 to 31209
 msgctxt "#31210"
 msgid "Contributors"
-msgstr ""
+msgstr "Unterstützer"
 
 msgctxt "#31211"
 msgid "Rendering speed"
-msgstr ""
+msgstr "Render-Geschwindigkeit"
 
 msgctxt "#31212"
 msgid "Memory used"
-msgstr ""
+msgstr "Benutzter Arbeitsspeicher"
 
 msgctxt "#31213"
 msgid "Hardware decoding"
-msgstr ""
+msgstr "Hardware-Dekodierung"
 
 msgctxt "#31214"
 msgid "Pixel format"
-msgstr ""
+msgstr "Pixelformat"
 
 msgctxt "#31215"
 msgid "Frames per second"
-msgstr ""
+msgstr "Bilder pro Sekunde"
 
 msgctxt "#31216"
 msgid "aspect ratio"
-msgstr ""
+msgstr "Seitenverhältnis"
 
 msgctxt "#31217"
 msgid "Decoder"
-msgstr ""
+msgstr "Decoder"
 
 msgctxt "#31218"
 msgid "Codec"
-msgstr ""
+msgstr "Codec"
 
 msgctxt "#31219"
 msgid "Video process information"
-msgstr ""
+msgstr "Videoverarbeitungsinformation"
 
 msgctxt "#31220"
 msgid "Audio process information"
-msgstr ""
+msgstr "Audioverarbeitungsinformation"
 
 msgctxt "#31221"
 msgid "Location"
-msgstr ""
+msgstr "Ort"
 
 msgctxt "#31222"
 msgid "Play speed"
-msgstr ""
+msgstr "Wiedergabegeschwindigkeit"
 
 msgctxt "#31223"
 msgid "Select Resolution"
-msgstr ""
+msgstr "Auflösung auswählen"
 
 msgctxt "#31224"
 msgid "Select Program"
-msgstr ""
+msgstr "Programm auswählen"
 
 msgctxt "#31225"
 msgid "Toggle subtitle"
-msgstr ""
+msgstr "Untertitel umschalten"
 
 msgctxt "#31226"
 msgid "Toggle audio stream"
-msgstr ""
+msgstr "Tonspur wechseln"
 
 msgctxt "#31227"
 msgid "available"
-msgstr ""
+msgstr "verfügbar"
 
 msgctxt "#31228"
 msgid "Add-on shortcut"
-msgstr ""
+msgstr "Addon-Verknüpfung"
 
 msgctxt "#31229"
 msgid "Play speed"
-msgstr ""
+msgstr "Wiedergabegeschwindigkeit"
 
 msgctxt "#31230"
 msgid "Playing"
-msgstr ""
+msgstr "Es läuft"
 
 msgctxt "#31231"
 msgid "Paused"
-msgstr ""
+msgstr "Pausiert"
 
 msgctxt "#31232"
 msgid "FF"
-msgstr ""
+msgstr "Vorlauf"
 
 msgctxt "#31233"
 msgid "RW"
-msgstr ""
+msgstr "Rücklauf"
 
 msgctxt "#31234"
 msgid "Buffering"
-msgstr ""
+msgstr "Puffern"
 
 msgctxt "#31235"
 msgid "Now Playing"
-msgstr ""
+msgstr "Gerade läuft"
 
 msgctxt "#31236"
 msgid "End Time:"
-msgstr ""
+msgstr "Ende:"
 
 msgctxt "#31237"
 msgid "Welcome to TetradUI"
-msgstr ""
+msgstr "Willkommen bei TetradUI"
 
 msgctxt "#31238"
 msgid "Navigation is done using the top logo button.[CR]Using the skin setting it can either be placed top left or center.[CR][CR][B]Top logo button[/B][CR]Navigating between the blades is done using [I]left[/I] and [I]right[/I].[CR]Clicking the logo button will open a shortcuts sideblade.[CR][CR][B]Menu lists[/B][CR]If no widgets or submenus are present, you can navigate between the blades using [I]left[/I] and [I]right[/I] from the menu lists.[CR][CR][B]Widgets[/B][CR]If widgets are present, [I]left[/I] from the menu lists will take you to the widgets.[CR][I]Left[/I] or [I]right[/I] will take you back to the menu lists.[CR][CR][B]Submenu lists[/B][CR]If submenus are present, [I]right[/I] from the menu lists will take you there.[CR][I]Left[/I] from the submenus will take you back to the menu and [I]right[/I] will take you to the widgets.[CR]If no widgets are present, [I]right[/I] will switch blade."
-msgstr ""
+msgstr "Die Navigation erfolgt über die obere Logo-Schaltfläche.[CR]Über die Skin-Einstellung lässt sie sich oben links oder mittig platzieren.[CR][CR][B]Obere Logo-Schaltfläche[/B][CR]Zwischen den Blades navigierst du mit [I]Links[/I] und [I]Rechts[/I].[CR]Ein Klick auf die Logo-Schaltfläche öffnet ein seitliches Verknüpfungs-Blade.[CR][CR][B]Menülisten[/B][CR]Sind keine Widgets oder Untermenüs vorhanden, kannst du aus den Menülisten mit [I]Links[/I] und [I]Rechts[/I] zwischen den Blades wechseln.[CR][CR][B]Widgets[/B][CR]Sind Widgets vorhanden, gelangst du aus den Menülisten mit [I]Links[/I] zu den Widgets.[CR]Mit [I]Links[/I] oder [I]Rechts[/I] kehrst du zu den Menülisten zurück.[CR][CR][B]Untermenülisten[/B][CR]Sind Untermenüs vorhanden, gelangst du aus den Menülisten mit [I]Rechts[/I] dorthin.[CR]Aus den Untermenüs führt [I]Links[/I] zurück ins Menü und [I]Rechts[/I] zu den Widgets.[CR]Sind keine Widgets vorhanden, wechselt [I]Rechts[/I] das Blade."
 
 msgctxt "#31239"
 msgid "Never show again"
-msgstr ""
+msgstr "Nicht mehr anzeigen"
 
 msgctxt "#31240"
 msgid "Hidden channels"
-msgstr ""
+msgstr "Ausgeblendete Sender"
 
 msgctxt "#31241"
 msgid "Navigation"
-msgstr ""
+msgstr "Navigation"
 
 msgctxt "#31242"
 msgid "Available groups"
-msgstr ""
+msgstr "Verfügbare Gruppen"
 
 msgctxt "#31243"
 msgid "Hidden channels"
-msgstr ""
+msgstr "Ausgeblendete Sender"
 
 msgctxt "#31244"
 msgid "Add group"
-msgstr ""
+msgstr "Gruppe hinzufügen"
 
 msgctxt "#31245"
 msgid "Rename group"
-msgstr ""
+msgstr "Gruppe umbenennen"
 
 msgctxt "#31246"
 msgid "Delete group"
-msgstr ""
+msgstr "Gruppe löschen"
 
 msgctxt "#31247"
 msgid "Timeshift"
-msgstr ""
+msgstr "Zeitversatz"
 
 msgctxt "#31248"
 msgid "Channel group"
-msgstr ""
+msgstr "Sendergruppe"
 
 msgctxt "#31249"
 msgid "Recently played"
-msgstr ""
+msgstr "Kürzlich wiedergegeben"
 
 msgctxt "#31250"
 msgid "Poster Big"
-msgstr ""
+msgstr "Großes Poster"
 
 msgctxt "#31251"
 msgid "Thumb Info"
-msgstr ""
+msgstr "Vorschaubild-Info"
 
 # empty strings from id 31252 to 31299
 msgctxt "#31300"
 msgid "Please setup a music source!"
-msgstr ""
+msgstr "Bitte eine Musikquelle einrichten!"
 
 msgctxt "#31301"
 msgid "Please setup[CR]movie and tv show sources!"
-msgstr ""
+msgstr "Bitte richte[CR]Film- und Serienquellen ein!"
 
 msgctxt "#31302"
 msgid "Working"
-msgstr ""
+msgstr "Beschäftigt"
 
 msgctxt "#31303"
 msgid "Last logged on"
-msgstr ""
+msgstr "Zuletzt angemeldet"
 
 msgctxt "#31304"
 msgid "Memory Usage"
-msgstr ""
+msgstr "Speicherverwendung"
 
 msgctxt "#31305"
 msgid "Reset"
-msgstr ""
+msgstr "Zurücksetzen"
 
 msgctxt "#31306"
 msgid "Power off"
-msgstr ""
+msgstr "Ausschalten"
 
 msgctxt "#31307"
 msgid "Quit Kodi"
-msgstr ""
+msgstr "Kodi beenden"
 
 # empty string with id 31308
 msgctxt "#31309"
 msgid "Hide Button - "
-msgstr ""
+msgstr "Schaltfläche ausblenden – "
 
 msgctxt "#31313"
 msgid "No Weather add-on enabled go to Settings/Weather to enable weather forecast"
-msgstr ""
+msgstr "Kein Wetter-Addon aktiviert – gehe zu Einstellungen/Wetter, um die Wettervorhersage zu aktivieren"
 
 msgctxt "#31314"
 msgid "Hide widgets"
-msgstr ""
+msgstr "Widgets ausblenden"
 
 msgctxt "#31315"
 msgid "Install add-ons"
-msgstr ""
+msgstr "Addons installieren"
 
 msgctxt "#31316"
 msgid "Search add-ons"
-msgstr ""
+msgstr "Addons suchen"
 
 msgctxt "#31317"
 msgid "Center top logo button"
-msgstr ""
+msgstr "Obere Logo-Schaltfläche zentrieren"
 
 msgctxt "#31318"
 msgid "RDS"
-msgstr ""
+msgstr "RDS"
 
 # empty strings from id 31319 to 31389
 msgctxt "#31390"
 msgid "Skin default"
-msgstr ""
+msgstr "Skin-Standard"
 
 msgctxt "#31391"
 msgid "Arial based (best for Non-English)"
-msgstr ""
+msgstr "Auf Arial basierend (am besten für Nicht-Englisch)"
 
 # empty strings from id 31392 to 31399
 msgctxt "#31400"
 msgid "Edit your display settings, including:[CR][CR]* Skin selection[CR]* View options[CR]* Screensaver[CR]* Date & time"
-msgstr ""
+msgstr "Bearbeite deine Anzeigeeinstellungen, darunter:[CR][CR]* Skin-Auswahl[CR]* Ansichtsoptionen[CR]* Bildschirmschoner[CR]* Datum und Uhrzeit"
 
 # empty string with id 31401
 msgctxt "#31402"
 msgid "Watch and manage the logging of Kodi events, including:[CR][CR]* Failed video library scraping[CR]* Add-on updates[CR]* PVR activities"
-msgstr ""
+msgstr "Überwache und verwalte die Protokollierung von Kodi-Ereignissen, darunter:[CR][CR]* Fehlgeschlagenes Einlesen der Videobibliothek[CR]* Addon-Aktualisierungen[CR]* PVR-Aktivitäten"
 
 msgctxt "#31403"
 msgid "Configure network and sharing settings, including:[CR][CR]* Proxy & DNS[CR]* Samba file sharing[CR]* UPNP server[CR]* Web server[CR]* External app control"
-msgstr ""
+msgstr "Konfiguriere Netzwerk- und Freigabeeinstellungen, darunter:[CR][CR]* Proxy und DNS[CR]* Samba-Dateifreigabe[CR]* UPnP-Server[CR]* Webserver[CR]* Steuerung durch externe Apps"
 
 msgctxt "#31404"
 msgid "Important system settings, including:[CR][CR]* Hardware[CR]* Power saving[CR]* Input devices[CR]* Master user locking"
-msgstr ""
+msgstr "Wichtige Systemeinstellungen, darunter:[CR][CR]* Hardware[CR]* Energiesparen[CR]* Eingabegeräte[CR]* Hauptbenutzer-Sperre"
 
 msgctxt "#31405"
 msgid "Manage user profiles, including:[CR][CR]* Creating profiles[CR]* Deleting profiles[CR]* Changing user settings"
-msgstr ""
+msgstr "Verwalte Benutzerprofile, darunter:[CR][CR]* Profile erstellen[CR]* Profile löschen[CR]* Benutzereinstellungen ändern"
 
 msgctxt "#31406"
 msgid "Change skin specific settings, including:[CR][CR]* Window backgrounds[CR]* Media view options[CR]* Image packs[CR]* Other misc. options"
-msgstr ""
+msgstr "Ändere skin-spezifische Einstellungen, darunter:[CR][CR]* Fenster-Hintergründe[CR]* Medienansichtsoptionen[CR]* Bildpakete[CR]* Sonstige Optionen"
 
 msgctxt "#31407"
 msgid "Configure PVR settings, including:[CR][CR]* Channels[CR]* Guide[CR]* Playback[CR]* Recordings[CR]* Reminders"
-msgstr ""
+msgstr "Konfiguriere PVR-Einstellungen, darunter:[CR][CR]* Sender[CR]* Programmführer (EPG)[CR]* Wiedergabe[CR]* Aufnahmen[CR]* Erinnerungen"
 
 msgctxt "#31408"
 msgid "Configure player settings, including:[CR][CR]* Library options[CR]* Hardware acceleration[CR]* Subtitles[CR]* DVD playback"
-msgstr ""
+msgstr "Konfiguriere Player-Einstellungen, darunter:[CR][CR]* Bibliotheksoptionen[CR]* Hardwarebeschleunigung[CR]* Untertitel[CR]* DVD-Wiedergabe"
 
 msgctxt "#31409"
 msgid "Configure media settings, including:[CR][CR]* Library options[CR]* File management[CR]* Videos, music, pictures options"
-msgstr ""
+msgstr "Konfiguriere Medieneinstellungen, darunter:[CR][CR]* Bibliotheksoptionen[CR]* Dateiverwaltung[CR]* Optionen für Videos, Musik und Bilder"
 
 msgctxt "#31410"
 msgid "Information on Kodi and your hardware, including:[CR][CR]* Storage[CR]* Network[CR]* Video[CR]* Hardware"
-msgstr ""
+msgstr "Informationen zu Kodi und deiner Hardware, darunter:[CR][CR]* Speicher[CR]* Netzwerk[CR]* Video[CR]* Hardware"
 
 msgctxt "#31411"
 msgid "Configure game settings, including:[CR][CR]* Gameplay options[CR]* RetroAchievements management"
-msgstr ""
+msgstr "Konfiguriere Spieleinstellungen, darunter:[CR][CR]* Spieloptionen[CR]* RetroAchievements-Verwaltung"
 
 # empty strings from id 31412 to 31458
 msgctxt "#31460"
 msgid "Welcome to Kodi[CR]Please choose your profile and log in"
-msgstr ""
+msgstr "Willkommen bei Kodi[CR]Bitte wähle dein Profil und melde dich an"
 
 msgctxt "#31461"
 msgid "Install add-ons"
-msgstr ""
+msgstr "Addons installieren"
 
 # empty strings from id 31462 to 31479
 msgctxt "#31480"
 msgid "[COLOR=orange][B]WARNING[/B] !![/COLOR][CR]Hiding all buttons will cause Navigation issues when switching between blades."
-msgstr ""
+msgstr "[COLOR=orange][B]WARNUNG[/B] !![/COLOR][CR]Das Ausblenden aller Schaltflächen führt beim Wechseln zwischen Blades zu Navigationsproblemen."
 
 msgctxt "#31481"
 msgid "These add-ons will improve the features and overall experience of the skin."
-msgstr ""
+msgstr "Diese Addons verbessern den Funktionsumfang und das Gesamterlebnis des Skins."
 
 # empty strings from id 31482 to 31498
 msgctxt "#31499"
 msgid "Not installed"
-msgstr ""
+msgstr "Nicht installiert"
 
 # empty string with id 31500
 msgctxt "#31501"
 msgid "Featured"
-msgstr ""
+msgstr "Hervorgehoben"
 
 msgctxt "#31502"
 msgid "Blades"
-msgstr ""
+msgstr "Blades"
 
 msgctxt "#31503"
 msgid "Image packs"
-msgstr ""
+msgstr "Bildpakete"
 
 msgctxt "#31504"
 msgid "Change mode"
-msgstr ""
+msgstr "Modus ändern"
 
 msgctxt "#31505"
 msgid "Watch as 2D"
-msgstr ""
+msgstr "In 2D ansehen"
 
 msgctxt "#31506"
 msgid "Local subtitle available"
-msgstr ""
+msgstr "Lokaler Untertitel verfügbar"
 
 msgctxt "#31507"
 msgid "Search local library"
-msgstr ""
+msgstr "Lokale Bibliothek durchsuchen"
 
 msgctxt "#31508"
 msgid "Search YouTube"
-msgstr ""
+msgstr "YouTube durchsuchen"
 
 msgctxt "#31509"
 msgid "Search add-ons"
-msgstr ""
+msgstr "Addons suchen"
 
 msgctxt "#31510"
 msgid "Video playlist"
-msgstr ""
+msgstr "Videowiedergabeliste"
 
 msgctxt "#31511"
 msgid "Select default background"
-msgstr ""
+msgstr "Standardhintergrund auswählen"
 
 # empty strings from id 31511 to 31517
 msgctxt "#31518"
 msgid "Game Settings Menu"
-msgstr ""
+msgstr "Spiel-Einstellungsmenü"
 
 msgctxt "#31519"
 msgid "Show splash screen"
-msgstr ""
+msgstr "Startbildschirm (Splash Screen) anzeigen"
 
 msgctxt "#31520"
 msgid "Show now playing video in the background"
-msgstr ""
+msgstr "Aktuell laufendes Video im Hintergrund anzeigen"
 
 msgctxt "#31521"
 msgid "Show music visualization in the background"
-msgstr ""
+msgstr "Musikvisualisierung im Hintergrund anzeigen"
 
 msgctxt "#31522"
 msgid "Show media specific fanart in the background"
-msgstr ""
+msgstr "Medienspezifische Fanart im Hintergrund anzeigen"
 
 msgctxt "#31523"
 msgid "Hide rain drop animation in the background"
-msgstr ""
-
-msgctxt "#31524"
-msgid "Don't blend background with fanart,visualization,video"
-msgstr ""
+msgstr "Regentropfen-Animation im Hintergrund ausblenden"
 
 msgctxt "#31525"
 msgid "Select rating"
-msgstr ""
+msgstr "Bewertung auswählen"
 
 msgctxt "#31526"
 msgid "Animate all fanart backgrounds"
-msgstr ""
+msgstr "Alle Fanart-Hintergründe animieren"
 
 msgctxt "#31527"
 msgid "Animate fanart backgrounds for music playing"
-msgstr ""
+msgstr "Fanart-Hintergründe bei Musikwiedergabe animieren"
 
 msgctxt "#31528"
 msgid "Enable Artist Slideshow fanart backgrounds"
-msgstr ""
+msgstr "Artist-Slideshow-Fanart-Hintergründe aktivieren"
 
 msgctxt "#31529"
 msgid "Blur backgrounds"
-msgstr ""
+msgstr "Hintergründe weichzeichnen"
 
 msgctxt "#31530"
 msgid "Fanart only"
-msgstr ""
+msgstr "Nur Fanart"
 
 msgctxt "#31531"
 msgid "Backgrounds only"
-msgstr ""
+msgstr "Nur Hintergründe"
 
 msgctxt "#31532"
 msgid "Fanart and backgrounds"
-msgstr ""
+msgstr "Fanart und Hintergründe"
 
 # empty strings from id 31533 to 31536
 msgctxt "#31537"
 msgid "Movie set information"
-msgstr ""
+msgstr "Filmreihen-Informationen"
 
 msgctxt "#31538"
 msgid "About"
-msgstr ""
+msgstr "Über"
 
 msgctxt "#31539"
 msgid "Supported add-ons"
-msgstr ""
+msgstr "Unterstützte Addons"
 
 msgctxt "#31540"
 msgid "Set Default Lyric fetching add-on for Music OSD"
-msgstr ""
+msgstr "Standard-Addon zum Abrufen von Liedtexten für das Musik-OSD festlegen"
 
 # empty string with id 31543
 msgctxt "#31542"
 msgid "In progress"
-msgstr ""
+msgstr "In Bearbeitung"
 
 msgctxt "#31543"
 msgid "In cinemas"
-msgstr ""
+msgstr "In den Kinos"
 
 msgctxt "#31544"
 msgid "Upcoming movies"
-msgstr ""
+msgstr "Zukünftige Filme"
 
 msgctxt "#31545"
 msgid "Unwatched movies"
-msgstr ""
+msgstr "Ungesehene Filme"
 
 msgctxt "#31546"
 msgid "Random movies"
-msgstr ""
+msgstr "Zufällige Filme"
 
 msgctxt "#31547"
 msgid "Premiered"
-msgstr ""
+msgstr "Erstmals ausgestrahlt"
 
 msgctxt "#31553"
 msgid "Settings level"
-msgstr ""
+msgstr "Einstellungsebene"
 
 msgctxt "#31554"
 msgid "Autologin"
-msgstr ""
+msgstr "Automatische Anmeldung"

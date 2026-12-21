@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Kodi Addons\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2023-05-17 14:17+0000\n"
+"PO-Revision-Date: 2026-12-21 23:32+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-tetradui/it_it/>\n"
 "Language: it_it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.17\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "TetradUI is a skin add-on for Kodi media center"
@@ -158,7 +158,7 @@ msgstr "Cambia traccia sottotitoli"
 
 msgctxt "#31226"
 msgid "Toggle audio stream"
-msgstr "Cambia traccia audio"
+msgstr "Cambia flusso audio"
 
 msgctxt "#31227"
 msgid "available"
@@ -194,7 +194,7 @@ msgstr "Buffering"
 
 msgctxt "#31235"
 msgid "Now Playing"
-msgstr "Ora in riproduzione"
+msgstr "In riproduzione"
 
 msgctxt "#31236"
 msgid "End Time:"
@@ -334,7 +334,7 @@ msgstr "Basato su Arial (meglio per non inglese)"
 # empty strings from id 31392 to 31399
 msgctxt "#31400"
 msgid "Edit your display settings, including:[CR][CR]* Skin selection[CR]* View options[CR]* Screensaver[CR]* Date & time"
-msgstr "Modifica impostazioni di visualizzazione, tra cui:[CR][CR]* Selezione skin[CR]* Opzioni visualizzazione[CR]* Salvaschermo[CR]* Data e ora"
+msgstr "Modifica impostazioni di visualizzazione, tra cui:[CR][CR]* Selezione skin[CR]* Opzioni vista[CR]* Salvaschermo[CR]* Data e ora"
 
 # empty string with id 31401
 msgctxt "#31402"
@@ -355,7 +355,7 @@ msgstr "Gestisci profili utente, tra cui:[CR][CR]* Creazione profili[CR]* Elimin
 
 msgctxt "#31406"
 msgid "Change skin specific settings, including:[CR][CR]* Window backgrounds[CR]* Media view options[CR]* Image packs[CR]* Other misc. options"
-msgstr "Modifica impostazioni specifiche della skin, tra cui:[CR][CR]* Sfondi delle finestre[CR]* Opzioni di visualizzazione multimediale[CR]* Pacchetti di immagini[CR]* Altre opzioni"
+msgstr "Modifica impostazioni specifiche della skin, tra cui:[CR][CR]* Sfondi delle finestre[CR]* Opzioni vista multimediale[CR]* Pacchetti di immagini[CR]* Altre opzioni"
 
 msgctxt "#31407"
 msgid "Configure PVR settings, including:[CR][CR]* Channels[CR]* Guide[CR]* Playback[CR]* Recordings[CR]* Reminders"
@@ -470,10 +470,6 @@ msgctxt "#31523"
 msgid "Hide rain drop animation in the background"
 msgstr "Nascondi animazione della goccia di pioggia sullo sfondo"
 
-msgctxt "#31524"
-msgid "Don't blend background with fanart,visualization,video"
-msgstr "Non fondere lo sfondo con fanart, visualizzazione, video"
-
 msgctxt "#31525"
 msgid "Select rating"
 msgstr "Seleziona valutazione"
@@ -555,6 +551,10 @@ msgstr "Livello impostazioni"
 msgctxt "#31554"
 msgid "Autologin"
 msgstr "Accesso automatico"
+
+#~ msgctxt "#31524"
+#~ msgid "Don't blend background with fanart,visualization,video"
+#~ msgstr "Non fondere lo sfondo con fanart, visualizzazione, video"
 
 # empty strings from id 31012 to 31019
 #~ msgctxt "#31020"
